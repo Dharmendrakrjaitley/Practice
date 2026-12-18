@@ -46,6 +46,7 @@ public class Test2 {
 
         String temp=str.toLowerCase();
         System.out.println(temp);
+        System.out.println(temp);
 	
 	}
 
