@@ -12,6 +12,16 @@ public class Test27 {
         System.out.println(k==l);
         System.out.println(k.equals(l));
         System.out.println(m==n);
+
+        Integer a = 127, b = 127;
+        System.out.println(a == b);       // true  (cached)
+
+        Integer c = 128, d = 128;
+        System.out.println(c == d);       // false (different objects)
+        System.out.println(c.equals(d));  // true  (value equality)
+
+
+
     }
 
 }
